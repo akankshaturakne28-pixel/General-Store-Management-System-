@@ -1,28 +1,25 @@
 # General Store Management System
 
-College: KJS College, Kopargaon
-Student: Turakne Akanksha Vijay
-Technology: HTML, CSS, JavaScript, Python Flask, MySQL
+A simple store management web app built with Python Flask.
 
-## Main Modules
-1. Admin Login
-2. Dashboard
-3. Category Management
-4. Product & Stock Management
-5. Customer Management
-6. Billing / Sales
-7. Reports
-8. Low Stock Detection
+## Features
+- Admin login
+- Products and categories management
+- Customers management
+- Billing
+- Sales reports and dashboard
 
-## Run
-1. Install Python and MySQL.
-2. Open MySQL and run `schema.sql`.
-3. Open terminal in this folder.
-4. Run: `pip install -r requirements.txt`
-5. If your MySQL password is not blank, edit DB_CONFIG in app.py.
-6. Run: `python app.py`
-7. Open: http://127.0.0.1:5000
+## Tech Stack
+- Python (Flask)
+- HTML, CSS, JavaScript
+- SQL database
 
-Login:
-Username: admin
-Password: admin123
+## How to Run
+1. Install Python 3
+2. Install requirements:
+   pip install -r requirements.txt
+3. Create the database using schema.sql
+4. Run the app:
+   python app.py
+5. Open http://127.0.0.1:5000 in your browser
+
